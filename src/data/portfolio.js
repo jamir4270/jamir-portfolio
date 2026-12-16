@@ -10,16 +10,16 @@ export const profile = {
 
 export const aboutLong = [
   [
-    ['I am a Computer Science student at Visayas State University and a proud ', ''],
+    ['I am a senior Computer Science student at Visayas State University and a ', ''],
     ['DOST Undergraduate Scholar', 'b'],
-    ['. My work centers on a simple idea: ', ''],
+    [' who builds full-stack web applications and leads the teams behind them. My work centers on a simple idea: ', ''],
     ['build systems that create lasting impact, and build teams that can sustain them.', 'i'],
   ],
   [
-    ['As a full-stack developer and technical lead, I build web and mobile applications across election platforms, POS and inventory systems, campus tools, and mobile utilities. My recent professional experience includes backend development with ASP.NET Core MVC and technical leadership in the Alliance Summer Bridge Training Program — covering CI pipelines, QA testing, and enterprise SDLC practices.', ''],
+    ['Currently, I serve as Technical Lead for Project Florence — a student records platform for VSU’s Faculty of Nursing — and as a Backend Developer on Veris and USSC Connect, a multi-tenant platform for VSU student organizations. Previously, I interned at Alliance Software Inc. as a Technical Lead and Backend Developer, where I was recognized as a Top Performing Trainee.', ''],
   ],
   [
-    ['Beyond shipping, I lead as President of the Computer Science Students’ Society, mentor juniors in programming fundamentals, and use AI-assisted workflows to deliver faster without cutting quality.', ''],
+    ['Beyond shipping software, I serve as Public Relations Officer and former President of the Computer Science Students’ Society, mentor junior students in programming fundamentals, and train in data science and machine learning through the University of Tokyo’s GCI World program.', ''],
   ],
 ]
 
@@ -36,9 +36,9 @@ export const navItems = [
 export const projects = [
   {
     title: 'Oreo Finance', year: '2026',
-    description: 'Built as a personal full-stack project — multi-currency accounts with auto cross-currency transfers, rollover budgets per category, realtime sync across devices, installable PWA, and an analytics dashboard.',
+    description: 'Full-stack personal finance tracker with multi-currency accounts, cross-currency transfers, category budgets that carry unspent or overspent balances into the next period, spending analytics, and installable PWA support.',
     role: 'FULL-STACK DEV',
-    stack: 'NEXT.JS + SUPABASE',
+    stack: 'NEXT.JS + TYPESCRIPT + SUPABASE',
     image: '/images/projects/oreo.png',
     githubUrl: 'https://github.com/jamir4270/oreo-finance',
     demoUrl: 'https://oreo-finance.vercel.app/',
@@ -46,7 +46,7 @@ export const projects = [
   },
   {
     title: 'Project Minerva', year: '2026',
-    description: 'Technical lead and backend developer for Alliance Summer Bridge — led team workflow and built the borrowing/fines engine, role-based access, audit trail, PDF reports, and Mailtrap SMTP notifications with EF Core and SQL Server.',
+    description: 'Library management system built during the Alliance Software Inc. internship — led the intern team, set up CI and QA testing, and built the borrowing and fines engine, role-based access, and audit trail. Recognized as a Top Performing Trainee.',
     role: 'TECHNICAL LEAD & BACKEND DEV',
     stack: 'ASP.NET CORE MVC + SQL SERVER',
     image: '/images/projects/minerva.jpg',
@@ -55,9 +55,9 @@ export const projects = [
     demoLabel: 'Live Demo',
   },
   {
-    title: 'USSC Connect', year: '2026',
-    description: 'QA contributor on the student portal for USSC Connect — multi-tenant organization management for VSU student orgs (USSC-focused iteration toward fast, transparent campus services); continued as Backend Developer & QA on Veris, its successor system now in active development.',
-    role: 'QA',
+    title: 'Veris & USSC Connect', year: '2026',
+    description: 'Multi-tenant platform for VSU student organizations and its dedicated USSC Connect deployment — spearheaded the Veris student portal for attendance, fines, fees, and online payments, built bulk attendance recording, and contributed frontend loading states and QA.',
+    role: 'BACKEND, FRONTEND & QA',
     stack: 'NEXT.JS + FIREBASE + VERCEL',
     image: '/images/projects/ussc-connect.png',
     githubUrl: null,
@@ -66,7 +66,7 @@ export const projects = [
   },
   {
     title: 'Student Organization Election System', year: '2026',
-    description: 'Secure and transparent student election platform, led end-to-end.',
+    description: 'Student voting platform with an administrative dashboard for running elections, led end-to-end.',
     role: 'TECHNICAL LEAD & DEV',
     stack: 'NEXT.JS + SUPABASE',
     image: '/images/projects/election-system.png',
@@ -76,9 +76,9 @@ export const projects = [
   },
   {
     title: 'AUJ Store Management System', year: '2025',
-    description: 'POS and inventory tracking web application for daily store operations.',
+    description: 'Point-of-sale and inventory web app with low-stock alerts and a daily sales and profit dashboard.',
     role: 'LEAD DEV',
-    stack: 'REACT + MYSQL',
+    stack: 'NEXT.JS + TYPESCRIPT + SUPABASE',
     image: '/images/projects/auj-store.png',
     githubUrl: 'https://github.com/jamir4270/auj-store',
     demoUrl: 'https://auj-store.vercel.app/',
@@ -86,9 +86,9 @@ export const projects = [
   },
   {
     title: 'VSU Nursing Conduct System', year: '2025',
-    description: 'Campus behavior tracking with secure dashboards for students, faculty, and administrators.',
+    description: 'Student conduct tracker with separate dashboards for students, faculty, and administrators, a review workflow, and automatic email notifications.',
     role: 'FULL-STACK DEV',
-    stack: 'NEXT.JS + SUPABASE',
+    stack: 'NEXT.JS + TYPESCRIPT + SUPABASE',
     image: '/images/projects/nursing-conduct.png',
     githubUrl: 'https://github.com/CSci-153-Web-Systems-and-Technologies/batch-2025-vsu-ncs-web',
     demoUrl: 'https://vsu-ncs-real.vercel.app/',
@@ -96,7 +96,7 @@ export const projects = [
   },
   {
     title: 'Hippocrates’ Tool', year: '2025',
-    description: 'Interactive academic symptom-checking web app for respiratory concerns. Educational use only.',
+    description: 'Rule-based respiratory symptom checker that screens for allergies and health risks. Educational use only.',
     role: 'FRONTEND DEV',
     stack: 'REACT + TAILWIND',
     image: '/images/projects/hippocrates-tool.png',
@@ -106,9 +106,9 @@ export const projects = [
   },
   {
     title: 'RoboArm Controller', year: '2025',
-    description: 'Mobile app for real-time wireless control of a 4-axis robotic arm. 120+ downloads on Uptodown.',
+    description: 'Mobile app that controls a 4-axis robotic arm over Bluetooth with on-screen joysticks; published on Uptodown with 120+ downloads.',
     role: 'MOBILE DEV',
-    stack: 'FLUTTER',
+    stack: 'FLUTTER + ARDUINO',
     image: '/images/projects/roboarm.webp',
     githubUrl: 'https://github.com/jamir4270/roboarm_controller_app',
     demoUrl: 'https://roboarm-controller.en.uptodown.com/android',
@@ -116,7 +116,7 @@ export const projects = [
   },
   {
     title: 'GWACalc', year: '2025',
-    description: 'Offline-first mobile app for calculating and storing General Weighted Average.',
+    description: 'Offline mobile app that calculates and stores a student’s General Weighted Average.',
     role: 'MOBILE DEV',
     stack: 'FLUTTER',
     image: '/images/projects/gwacalc.jpg',
@@ -127,45 +127,60 @@ export const projects = [
 ]
 
 export const skills = {
-  Frontend: ['Next.js', 'React', 'Tailwind CSS', 'Flutter'],
-  'Backend & Cloud': ['Supabase', 'Firebase', 'Express', 'MySQL', 'MS SQL Server', 'ASP.NET Core MVC', 'Git'],
-  Languages: ['C/C++', 'C#', 'Python', 'Java', 'JavaScript', 'TypeScript', 'Dart', 'SQL', 'R'],
+  Languages: ['TypeScript', 'JavaScript', 'Python', 'C#', 'C/C++', 'Java', 'Dart', 'SQL', 'R'],
+  Frameworks: ['Next.js', 'React', 'Express', 'ASP.NET Core MVC', 'Flutter', 'Tailwind CSS'],
+  'Databases & Tools': ['PostgreSQL', 'Supabase', 'Firebase', 'MySQL', 'SQL Server', 'Git', 'Jupyter', 'RStudio'],
 }
 
 export const education = {
   school: 'Visayas State University',
-  degree: 'BS in Computer Science',
+  degree: 'BS Computer Science',
   period: '2023 — Present',
   location: 'Baybay City, Leyte',
   headline: 'DOST Scholar',
-  subline: 'Undergraduate Scholar since 2023 · Class of 2027',
-  highlights: ['DOST Undergraduate Scholar', 'College Honors 2023–2024', 'CS Students’ Society President'],
+  subline: 'Undergraduate Scholar since 2023 · Expected 2027',
+  highlights: [
+    'DOST Undergraduate Scholar',
+    'GCI World Cohort · Matsuo-Iwasawa Lab, UTokyo',
+    'College Honors 2023–2024',
+    'Former CS Students’ Society President',
+  ],
 }
 
 export const experience = [
   {
-    role: 'Backend Developer & QA',
-    org: 'Veris — Active',
-    year: '2026–Present',
+    role: 'Technical Lead',
+    org: 'Project Florence — VSU Faculty of Nursing',
+    year: 'Sep 2026–Present',
+  },
+  {
+    role: 'Backend Developer',
+    org: 'Veris & USSC Connect',
+    year: 'Aug 2026–Present',
+  },
+  {
+    role: 'Public Relations Officer',
+    org: 'Computer Science Students’ Society, VSU',
+    year: 'Aug 2026–Present',
   },
   {
     role: 'Technical Lead · Backend Developer Intern',
-    org: 'Alliance Software Inc. — Summer Bridge',
-    year: '2026',
+    org: 'Alliance Software Inc. — Top Performing Trainee',
+    year: 'Jun–Jul 2026',
+  },
+  {
+    role: 'Frontend Developer & QA Tester',
+    org: 'USSC Connect',
+    year: 'Jan–Apr 2026',
   },
   {
     role: 'President',
     org: 'Computer Science Students’ Society, VSU',
-    year: '2025–Present',
-  },
-  {
-    role: 'Committee on Education Head',
-    org: 'CS3, VSU',
-    year: '2025',
+    year: '2025–2026',
   },
   {
     role: 'CS3 Mentor',
-    org: 'Dept. of Computer Science and Technology, VSU',
+    org: 'Computer Science Students’ Society, VSU',
     year: '2024–Present',
   },
   {
@@ -176,24 +191,28 @@ export const experience = [
 ]
 
 export const thesis = {
-  title: 'Mobile-Based Copra Visual Quality Classifier Using Hybrid Computer Vision and Rule-Based Framework',
+  title: 'Fine-Tuning a Multilingual Embedding Model for Cebuano Passage Retrieval on Formal and Code-Switched Queries',
   description:
-    'On-device visual quality grading for copra (dried coconut kernel) combining a lightweight image classifier with an interpretable rule-based layer for buying-station workflows. Designed for offline use in low-connectivity field settings.',
+    'Adapting a multilingual embedding model for Cebuano passage retrieval, targeting both formal Cebuano and code-switched queries to improve information retrieval in low-resource Philippine language settings.',
   status: 'In Progress',
 }
 
 export const leadership = [
   {
-    role: 'Computer Science Students’ Society President', org: 'Computer Science Students’ Society (CS3)', year: '2025–Present',
-    points: ['Departmental events', 'Delegation', 'Student officer leadership', 'Mentorship initiatives'],
+    role: 'Public Relations Officer', org: 'Computer Science Students’ Society (CS3)', year: 'Aug 2026–Present',
+    points: ['External partnerships', 'Council communications', 'Mentoring current president'],
+  },
+  {
+    role: 'President', org: 'Computer Science Students’ Society (CS3)', year: '2025–2026',
+    points: ['CS Week & 2025 Acquaintance Party', 'Officer delegation', 'Mentorship initiatives'],
+  },
+  {
+    role: 'Mentor', org: 'Computer Science Students’ Society (CS3)', year: '2024–Present',
+    points: ['Programming fundamentals', 'Object-Oriented Programming', 'One-on-one tutoring', 'Hands-on coding sessions'],
   },
   {
     role: 'Committee on Education Head', org: 'Computer Science Students’ Society (CS3)', year: '2025',
-    points: ['Academic study groups', 'Tutoring support', 'Student/faculty liaison work'],
-  },
-  {
-    role: 'CS3 Mentor', org: 'Department of Computer Science and Technology, VSU', year: '2024–Present',
-    points: ['Object-Oriented Programming', 'Fundamentals of Programming', 'One-on-one tutoring', 'Hands-on coding sessions'],
+    points: ['Academic study groups', 'Student/faculty academic liaison'],
   },
 ]
 
@@ -210,8 +229,9 @@ export const recommendations = [
 ]
 
 export const certifications = [
-  { title: 'Introduction to Data Science', org: 'CISCO Networking Academy', href: 'https://www.credly.com/badges/7b05682c-0d96-4ea5-bc12-d4d6272f45e7' },
-  { title: 'Data Literacy', org: 'DataCamp', href: 'https://www.datacamp.com/skill-verification/DL0038401423097' },
+  { title: 'Cybersecurity', org: 'Asian Development Bank Institute · Oct 2026', href: null },
+  { title: 'Introduction to Data Science', org: 'Cisco Networking Academy', href: 'https://www.credly.com/badges/7b05682c-0d96-4ea5-bc12-d4d6272f45e7' },
+  { title: 'Data Literacy', org: 'DataCamp · Dec 2025', href: 'https://www.datacamp.com/skill-verification/DL0038401423097' },
 ]
 
 export const socials = [
@@ -221,19 +241,19 @@ export const socials = [
 ]
 
 export const achievements = [
+  { title: 'Top 10 of 200 university teams — TrendAI UCTF', year: '2025' },
+  { title: 'Top 9 — DICT StartUp Challenge, Region VIII', year: '2025' },
+  { title: 'Finalist — ByteForward Hackathon, Visayas Leg', year: '2025' },
   { title: 'Champion — CS Week Hackathon', year: '2025' },
   { title: 'Champion — CS Week Quiz Bee', year: '2025' },
-  { title: 'Finalist — ByteForward Hackathon Visayas Leg', year: '2025' },
-  { title: 'Top 5 — DICT StartUp Challenge Region VIII', year: '2025' },
-  { title: 'Top 10 of 200 teams — TrendAI UCTF', year: '2025' },
-  { title: 'College Honors — VSU Honors Convocation', year: '2023–2024' },
-  { title: 'DOST Undergraduate Scholarship Passer', year: '2023' },
+  { title: 'College Honors — Visayas State University', year: '2023–2024' },
+  { title: 'DOST Undergraduate Scholarship', year: '2023' },
 ]
 
 export const gallery = [
-  { title: 'Alliance Summer Bridge', hint: 'Internship — Tech Lead & Backend', image: '/images/gallery/alliance.jpg' },
+  { title: 'Alliance Summer Bridge', hint: 'Top Performing Trainee — Tech Lead & Backend', image: '/images/gallery/alliance.jpg' },
   { title: 'ByteForward Visayas Leg', hint: 'Finalist — Converge SME', image: '/images/gallery/converge-sme.jpg' },
-  { title: 'DICT Startup Challenge VIII', hint: 'Top 5 — Region VIII', image: '/images/gallery/dictx.jpg' },
+  { title: 'DICT Startup Challenge VIII', hint: 'Top 9 — Region VIII', image: '/images/gallery/dictx.jpg' },
   { title: 'TrendAI UCTF', hint: 'Top 10 of 200 teams', image: '/images/gallery/trendUCTF.jpg' },
-  { title: 'Veris Team', hint: 'Backend Developer & QA — Active', image: '/images/gallery/veris.jpg' },
+  { title: 'Veris Team', hint: 'Backend Developer — Active', image: '/images/gallery/veris.jpg' },
 ]
