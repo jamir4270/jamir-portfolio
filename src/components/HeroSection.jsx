@@ -91,11 +91,12 @@ export function HeroBlock() {
             <MapPin size={12} className="text-slate-500" aria-hidden="true" />
             {profile.location}
           </motion.p>
-          <motion.p variants={item} className="mb-3 text-sm text-slate-600 sm:text-base">{profile.roles.split(' / ').join('  /  ')}</motion.p>
+          <motion.p variants={item} className="mb-1 text-sm text-slate-600 sm:text-base">{profile.roles.split(' / ').join('  /  ')}</motion.p>
+          <motion.p variants={item} className="mb-3 text-sm text-slate-600">{profile.availability}</motion.p>
           <motion.div variants={item} className="flex flex-col justify-between gap-2 md:flex-row md:items-end">
             <div className="flex flex-wrap gap-2">
               <Magnetic strength={16}>
-                <GlassButton href={profile.cvUrl} target="_blank" rel="noreferrer" icon={Download} primary>Download CV <ArrowRight size={13} aria-hidden="true" className="relative z-10" /></GlassButton>
+                <GlassButton href={profile.cvUrl} target="_blank" rel="noreferrer" icon={Download} primary>Download Resume <ArrowRight size={13} aria-hidden="true" className="relative z-10" /></GlassButton>
               </Magnetic>
               <GlassButton href={`mailto:${profile.email}`} icon={Mail}>Send Email</GlassButton>
             </div>

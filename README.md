@@ -18,7 +18,7 @@ npm run build
 ## Content & assets
 
 - All portfolio content lives in `src/data/portfolio.js` (projects, experience, recommendations, certs, socials, gallery).
-- Images live in `public/images/` (`profile.jpg`, `projects/*.png|jpg|webp`, `gallery/*.jpg|png`). CV at `public/Andrade_Resume.pdf`.
+- Images live in `public/images/` (`profile.jpg`, `projects/*.png|jpg|webp`, `gallery/*.jpg|webp`). Resume at `public/Andrade_Resume.pdf`.
 - Contact form uses EmailJS (`@emailjs/browser`) — copy `.env.example` to `.env.local` and set `VITE_EMAILJS_*` keys.
 
 ## Main structure
