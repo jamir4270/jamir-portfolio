@@ -1,7 +1,8 @@
 export const profile = {
   name: 'Jamir Oasis M. Andrade',
   location: 'Ormoc City, Leyte, Philippines',
-  roles: 'Full-Stack Developer / Technical Lead / Mentor',
+  roles: 'Full-Stack Developer / Technical Lead',
+  availability: 'Open to software engineering internships and freelance work.',
   email: 'jamirandrade4270@gmail.com',
   cvUrl: '/Andrade_Resume.pdf',
   badge: 'DOST Scholar · Since 2023',
@@ -19,7 +20,7 @@ export const aboutLong = [
     ['Currently, I serve as Technical Lead for Project Florence — a student records platform for VSU’s Faculty of Nursing — and as a Backend Developer on Veris and USSC Connect, a multi-tenant platform for VSU student organizations. Previously, I interned at Alliance Software Inc. as a Technical Lead and Backend Developer, where I was recognized as a Top Performing Trainee.', ''],
   ],
   [
-    ['Beyond shipping software, I serve as Public Relations Officer and former President of the Computer Science Students’ Society, mentor junior students in programming fundamentals, and train in data science and machine learning through the University of Tokyo’s GCI World program.', ''],
+    ['Beyond shipping software, I serve as Public Relations Officer and former President of the Computer Science Students’ Society, mentor junior students in programming fundamentals, and train in data science and machine learning through GCI World by the Matsuo-Iwasawa Lab, University of Tokyo, with a focus on analytics and models that inform business strategy.', ''],
   ],
 ]
 
@@ -35,38 +36,28 @@ export const navItems = [
 
 export const projects = [
   {
+    title: 'Project Florence', year: '2026',
+    description: 'Student records platform for VSU’s Faculty of Nursing covering events, payments, merits and demerits, service hours, and semester clearance. Designed the architecture and PostgreSQL schema and lead delivery.',
+    role: 'TECHNICAL LEAD',
+    stack: 'NEXT.JS + TYPESCRIPT + SUPABASE',
+    image: '/images/projects/florence.webp',
+    githubUrl: 'https://github.com/BSN101/project-florence',
+    demoUrl: 'https://project-florence-theta.vercel.app/',
+    demoLabel: 'Preview',
+  },
+  {
     title: 'Oreo Finance', year: '2026',
     description: 'Full-stack personal finance tracker with multi-currency accounts, cross-currency transfers, category budgets that carry unspent or overspent balances into the next period, spending analytics, and installable PWA support.',
     role: 'FULL-STACK DEV',
     stack: 'NEXT.JS + TYPESCRIPT + SUPABASE',
-    image: '/images/projects/oreo.png',
+    image: '/images/projects/oreo.webp',
     githubUrl: 'https://github.com/jamir4270/oreo-finance',
     demoUrl: 'https://oreo-finance.vercel.app/',
     demoLabel: 'Live Demo',
   },
   {
-    title: 'Project Minerva', year: '2026',
-    description: 'Library management system built during the Alliance Software Inc. internship — led the intern team, set up CI and QA testing, and built the borrowing and fines engine, role-based access, and audit trail. Recognized as a Top Performing Trainee.',
-    role: 'TECHNICAL LEAD & BACKEND DEV',
-    stack: 'ASP.NET CORE MVC + SQL SERVER',
-    image: '/images/projects/minerva.jpg',
-    githubUrl: 'https://github.com/Sharp-Mindz/asi-basecode/tree/release/PM.1.1.4',
-    demoUrl: null,
-    demoLabel: 'Live Demo',
-  },
-  {
-    title: 'Veris & USSC Connect', year: '2026',
-    description: 'Multi-tenant platform for VSU student organizations and its dedicated USSC Connect deployment — spearheaded the Veris student portal for attendance, fines, fees, and online payments, built bulk attendance recording, and contributed frontend loading states and QA.',
-    role: 'BACKEND, FRONTEND & QA',
-    stack: 'NEXT.JS + FIREBASE + VERCEL',
-    image: '/images/projects/ussc-connect.png',
-    githubUrl: null,
-    demoUrl: 'https://coral-ussc-bay.vercel.app/',
-    demoLabel: 'Live Demo',
-  },
-  {
     title: 'Student Organization Election System', year: '2026',
-    description: 'Student voting platform with an administrative dashboard for running elections, led end-to-end.',
+    description: 'Campus voting platform covering candidate setup, voting, and live tallying, with an admin dashboard for running elections. Led end-to-end development.',
     role: 'TECHNICAL LEAD & DEV',
     stack: 'NEXT.JS + SUPABASE',
     image: '/images/projects/election-system.png',
@@ -75,13 +66,23 @@ export const projects = [
     demoLabel: 'Live Demo',
   },
   {
-    title: 'AUJ Store Management System', year: '2025',
-    description: 'Point-of-sale and inventory web app with low-stock alerts and a daily sales and profit dashboard.',
-    role: 'LEAD DEV',
-    stack: 'NEXT.JS + TYPESCRIPT + SUPABASE',
-    image: '/images/projects/auj-store.png',
-    githubUrl: 'https://github.com/jamir4270/auj-store',
-    demoUrl: 'https://auj-store.vercel.app/',
+    title: 'Project Minerva', year: '2026',
+    description: 'Library management system delivered by an intern team in under three weeks of development. Led the team, configured CI and QA testing, and built the borrowing and fines engine, role-based access, and audit trail.',
+    role: 'TECHNICAL LEAD & BACKEND DEV',
+    stack: 'ASP.NET CORE MVC + SQL SERVER',
+    image: '/images/projects/minerva.jpg',
+    githubUrl: null,
+    demoUrl: null,
+    demoLabel: 'Live Demo',
+  },
+  {
+    title: 'Veris & USSC Connect', year: '2026',
+    description: 'Multi-tenant platform for VSU student organizations and its dedicated USSC Connect deployment — spearheaded the Veris student portal for attendance, fines, fees, and online payments, built bulk attendance recording, and contributed frontend loading states and QA.',
+    role: 'BACKEND, FRONTEND & QA',
+    stack: 'NEXT.JS + FIREBASE + VERCEL',
+    image: '/images/projects/ussc-connect.webp',
+    githubUrl: null,
+    demoUrl: 'https://coral-ussc-bay.vercel.app/',
     demoLabel: 'Live Demo',
   },
   {
@@ -95,13 +96,13 @@ export const projects = [
     demoLabel: 'Live Demo',
   },
   {
-    title: 'Hippocrates’ Tool', year: '2025',
-    description: 'Rule-based respiratory symptom checker that screens for allergies and health risks. Educational use only.',
-    role: 'FRONTEND DEV',
-    stack: 'REACT + TAILWIND',
-    image: '/images/projects/hippocrates-tool.png',
-    githubUrl: 'https://github.com/jamir4270/hippocrates-tool-2',
-    demoUrl: 'https://hippocratestool.vercel.app/',
+    title: 'AUJ Store Management System', year: '2025',
+    description: 'Point-of-sale and inventory web app with low-stock alerts and a daily sales and profit dashboard.',
+    role: 'LEAD DEV',
+    stack: 'NEXT.JS + TYPESCRIPT + SUPABASE',
+    image: '/images/projects/auj-store.png',
+    githubUrl: 'https://github.com/jamir4270/auj-store',
+    demoUrl: 'https://auj-store.vercel.app/',
     demoLabel: 'Live Demo',
   },
   {
@@ -113,6 +114,16 @@ export const projects = [
     githubUrl: 'https://github.com/jamir4270/roboarm_controller_app',
     demoUrl: 'https://roboarm-controller.en.uptodown.com/android',
     demoLabel: 'Uptodown',
+  },
+  {
+    title: 'Hippocrates’ Tool', year: '2025',
+    description: 'Rule-based respiratory symptom checker that screens for allergies and health risks. Educational use only.',
+    role: 'FRONTEND DEV',
+    stack: 'REACT + TAILWIND',
+    image: '/images/projects/hippocrates-tool.png',
+    githubUrl: 'https://github.com/jamir4270/hippocrates-tool-2',
+    demoUrl: 'https://hippocratestool.vercel.app/',
+    demoLabel: 'Live Demo',
   },
   {
     title: 'GWACalc', year: '2025',
@@ -138,9 +149,8 @@ export const education = {
   period: '2023 — Present',
   location: 'Baybay City, Leyte',
   headline: 'DOST Scholar',
-  subline: 'Undergraduate Scholar since 2023 · Expected 2027',
+  subline: 'Since 2023 · Expected graduation 2027',
   highlights: [
-    'DOST Undergraduate Scholar',
     'GCI World Cohort · Matsuo-Iwasawa Lab, UTokyo',
     'College Honors 2023–2024',
     'Former CS Students’ Society President',
@@ -183,11 +193,6 @@ export const experience = [
     org: 'Computer Science Students’ Society, VSU',
     year: '2024–Present',
   },
-  {
-    role: 'Hello World!',
-    org: 'Wrote my first line of code',
-    year: '2023',
-  },
 ]
 
 export const thesis = {
@@ -200,7 +205,7 @@ export const thesis = {
 export const leadership = [
   {
     role: 'Public Relations Officer', org: 'Computer Science Students’ Society (CS3)', year: 'Aug 2026–Present',
-    points: ['External partnerships', 'Council communications', 'Mentoring current president'],
+    points: ['External partnerships', 'Council communications', 'Student announcements'],
   },
   {
     role: 'President', org: 'Computer Science Students’ Society (CS3)', year: '2025–2026',
@@ -223,14 +228,14 @@ export const recommendations = [
     name: 'John Rhuel Laurente',
     title: 'Java Cloud Engineer at Rocket Partners',
     initials: 'JRL',
-    image: '/images/gallery/mentor.png',
+    image: '/images/gallery/mentor.webp',
     linkedin: 'https://www.linkedin.com/in/jrlaurente/',
   },
 ]
 
 export const certifications = [
   { title: 'Cybersecurity', org: 'Asian Development Bank Institute · Oct 2026', href: null },
-  { title: 'Introduction to Data Science', org: 'Cisco Networking Academy', href: 'https://www.credly.com/badges/7b05682c-0d96-4ea5-bc12-d4d6272f45e7' },
+  { title: 'Introduction to Data Science', org: 'Cisco Networking Academy · Sep 2025', href: 'https://www.credly.com/badges/7b05682c-0d96-4ea5-bc12-d4d6272f45e7' },
   { title: 'Data Literacy', org: 'DataCamp · Dec 2025', href: 'https://www.datacamp.com/skill-verification/DL0038401423097' },
 ]
 
@@ -242,7 +247,7 @@ export const socials = [
 
 export const achievements = [
   { title: 'Top 10 of 200 university teams — TrendAI UCTF', year: '2025' },
-  { title: 'Top 9 — DICT StartUp Challenge, Region VIII', year: '2025' },
+  { title: 'Top 9 — Philippine Startup Challenge X, Eastern Visayas (DICT)', year: '2025' },
   { title: 'Finalist — ByteForward Hackathon, Visayas Leg', year: '2025' },
   { title: 'Champion — CS Week Hackathon', year: '2025' },
   { title: 'Champion — CS Week Quiz Bee', year: '2025' },
@@ -253,7 +258,7 @@ export const achievements = [
 export const gallery = [
   { title: 'Alliance Summer Bridge', hint: 'Top Performing Trainee — Tech Lead & Backend', image: '/images/gallery/alliance.jpg' },
   { title: 'ByteForward Visayas Leg', hint: 'Finalist — Converge SME', image: '/images/gallery/converge-sme.jpg' },
-  { title: 'DICT Startup Challenge VIII', hint: 'Top 9 — Region VIII', image: '/images/gallery/dictx.jpg' },
+  { title: 'Philippine Startup Challenge X', hint: 'Top 9 — Eastern Visayas (DICT)', image: '/images/gallery/dictx.jpg' },
   { title: 'TrendAI UCTF', hint: 'Top 10 of 200 teams', image: '/images/gallery/trendUCTF.jpg' },
   { title: 'Veris Team', hint: 'Backend Developer — Active', image: '/images/gallery/veris.jpg' },
 ]
