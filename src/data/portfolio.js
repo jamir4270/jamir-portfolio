@@ -36,16 +36,6 @@ export const navItems = [
 
 export const projects = [
   {
-    title: 'Project Florence', year: '2026',
-    description: 'Student records platform for VSU’s Faculty of Nursing covering events, payments, merits and demerits, service hours, and semester clearance. Designed the architecture and PostgreSQL schema and lead delivery.',
-    role: 'TECHNICAL LEAD',
-    stack: 'NEXT.JS + TYPESCRIPT + SUPABASE',
-    image: '/images/projects/florence.webp',
-    githubUrl: 'https://github.com/BSN101/project-florence',
-    demoUrl: 'https://project-florence-theta.vercel.app/',
-    demoLabel: 'Preview',
-  },
-  {
     title: 'Oreo Finance', year: '2026',
     description: 'Full-stack personal finance tracker with multi-currency accounts, cross-currency transfers, category budgets that carry unspent or overspent balances into the next period, spending analytics, and installable PWA support.',
     role: 'FULL-STACK DEV',
@@ -74,6 +64,16 @@ export const projects = [
     githubUrl: null,
     demoUrl: null,
     demoLabel: 'Live Demo',
+  },
+  {
+    title: 'Project Florence', year: '2026',
+    description: 'Student records platform for VSU’s Faculty of Nursing covering events, payments, merits and demerits, service hours, and semester clearance. Designed the architecture and PostgreSQL schema and lead delivery.',
+    role: 'TECHNICAL LEAD',
+    stack: 'NEXT.JS + TYPESCRIPT + SUPABASE',
+    image: '/images/projects/florence.webp',
+    githubUrl: 'https://github.com/BSN101/project-florence',
+    demoUrl: 'https://project-florence-theta.vercel.app/',
+    demoLabel: 'Preview',
   },
   {
     title: 'Veris & USSC Connect', year: '2026',
