@@ -67,7 +67,7 @@ export const projects = [
   },
   {
     title: 'Project Florence', year: '2026',
-    description: 'Student records platform for VSU’s Faculty of Nursing covering events, payments, merits and demerits, service hours, and semester clearance. Designed the architecture and PostgreSQL schema and lead delivery.',
+    description: 'In development: student records platform for VSU’s Faculty of Nursing, planned to cover events, payments, merits and demerits, service hours, and semester clearance. Designed the architecture and PostgreSQL schema and lead the project.',
     role: 'TECHNICAL LEAD',
     stack: 'NEXT.JS + TYPESCRIPT + SUPABASE',
     image: '/images/projects/florence.webp',
