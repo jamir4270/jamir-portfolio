@@ -76,7 +76,7 @@ export default function ContactSection() {
             <MapPin size={14} className="shrink-0 text-[#0096c7]" aria-hidden="true" />
             <span>
               <span className="block text-sm font-semibold text-cardInk">Location</span>
-              <span className="text-sm text-slate-500">Brgy. Naungan, Ormoc City, Leyte</span>
+              <span className="text-sm text-slate-500">Ormoc City, Leyte, Philippines</span>
             </span>
           </GlassRow>
           <button
